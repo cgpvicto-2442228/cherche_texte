@@ -1,0 +1,2 @@
+﻿Aujourd'hui, un Gros Bateau est entré dans le chenal.
+Pratique utile pour tester la sensibilité aux majuscules et minuscules !
